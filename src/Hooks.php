@@ -319,7 +319,7 @@ class Hooks
     /**
      * Update hook.
      *
-     * @param $name
+     * @param             $name
      * @param string|null $version
      * @param bool        $migrate
      * @param bool        $seed
@@ -718,8 +718,8 @@ class Hooks
     /**
      * Make default hook data.
      *
-     * @param $name
-     * @param $type
+     * @param      $name
+     * @param      $type
      * @param bool $enable
      *
      * @return array
